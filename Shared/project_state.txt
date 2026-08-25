@@ -1,0 +1,47 @@
+PROJECT STATE
+
+Project: LXT 5.8 - 3
+Engine: Unreal Engine 5.8
+Genre/Direction: Horror game
+Current Phase: AI communication infrastructure
+
+COMPLETED
+- Unreal MCP connection tested successfully.
+- Blender MCP connection tested successfully.
+- Claude successfully demonstrated the Blender → FBX → Unreal pipeline.
+- Horror locker asset was created and imported into Unreal.
+- Locker scale was manually corrected in Unreal.
+- AI communication folder structure created.
+
+CURRENT COMMUNICATION STRUCTURE
+AI/
+└── 02_AI_Communication/
+    ├── ChatGPT/
+    │   └── chatgpt_status.txt
+    ├── Gemini/
+    │   └── gemini_status.txt
+    ├── Claude/
+    │   └── claude_status.txt
+    └── Shared/
+        ├── project_state.txt
+        └── communication_protocol.md
+
+CURRENT OBJECTIVE
+Build a controlled communication system between ChatGPT, Claude, and Gemini.
+
+CURRENT WORKFLOW
+Plan → Review → Approve → Execute → Verify → Update Project State
+
+CURRENT STATUS
+- Communication files exist.
+- Shared state file is being initialized.
+- Communication protocol file exists but has not yet been populated.
+- Claude is currently unavailable/rate-limited.
+- Gemini is not yet connected.
+- No AI should make uncontrolled changes to the project.
+
+AUTHORITY
+The human project owner has final authority over all decisions and changes.
+
+NEXT PLANNED STEP
+Populate and establish the shared communication protocol before connecting additional AI systems.

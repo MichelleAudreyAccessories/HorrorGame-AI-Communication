@@ -1,0 +1,20 @@
+# Git
+.git/
+
+# Unreal project files
+*.uproject
+*.uasset
+*.umap
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Blender
+*.blend
+*.blend1
+
+# Secrets
+.env
+*.key
+*.pem
